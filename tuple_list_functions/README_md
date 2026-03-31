@@ -1,0 +1,25 @@
+# Functions
+
+Function: named snd reusable block of code that designed to perform a spe
+
+Anatomy of Functions : Keyword is def(Opens every Functions definition) required thing when defining a Functions
+function_name(welcome_to_moringa)
+
+3 types of Functions
+
+1. No parameters, no returns values(use simplest form of function)
+2. 
+
+tuple: an order of immutable collection of items.(must items)
+
+List : orderded mutable collections of items, can be changed freely,add, remove, reorder, update sort etc
+most used data structures
+list =[] #square brackets
+
+scorces = [] #empty lists
+name = ['Dee', 'Allan', 'Nikkita', 'Joseph'] #list of strings
+values = [36.8, 40, 22.4, 30]   #list of numbers
+mixed_list = ['Dee', 20, True, 3.8, 'oranges']  #mixed list of types
+
+from RANGE
+numbers = list[(range1,6)]
