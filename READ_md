@@ -1,0 +1,18 @@
+Version control : a system that records every change that you make to your files overtime: with an aim of saving a history of your entire project.
+
+Uses of version control:
+1. Undo anything you create even months ago
+2. Collaborate
+3. Safe expriments
+4. Your portfolio : proof of work done
+5. History context cana be found through something called comit messages
+
+Git : a program that runs in your computer to track changes to your files. No internet is needed.It basically the coe engine in version control.
+GitHub : A website where one can upload their projects as backup, share with the world what you are doing and also collaborate with teammates.
+respitory : project folder that git watches: contains all project files that your project entails
+
+git remote add origin : adds the respitory to connect the local to the remote server(github)
+git init : initoalizes git
+statging area : preparation zone between working files and history commits
+git status : which files have being commited or tracked
+git add : git add. (adds everything) or git add READ_md
